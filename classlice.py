@@ -1,9 +1,11 @@
-list = ("program")
-print(list[0])
-print(list[-7])
-#print(list[::0]) error because slicing always need movement .
+count = 0
+p_n= '+977+11'
+f_r = ('')
+for i in range(len(p_n)):
+    if p_n[i] == '+':
+        count += 1
+        if count == 2:
+            continue
+    f_r += p_n[i]
 
-
-age = 19
-print(type(age))
-print(type(str(age)))
+print(f_r)
